@@ -1,0 +1,28 @@
+{
+  "run_id": "how-toys-r-us-was-killed-from-the-inside-20261201-220120",
+  "output_dir": "C:\\Users\\mm761\\.gemini\\antigravity\\scratch\\yt-factory\\output\\how-toys-r-us-was-killed-from-the-inside-20261201-220120",
+  "title": "How a $47 Billion Empire Collapsed in 6 Weeks",
+  "long_mp4": "C:\\Users\\mm761\\.gemini\\antigravity\\scratch\\yt-factory\\output\\how-toys-r-us-was-killed-from-the-inside-20261201-220120\\long_form_16x9.mp4",
+  "short_mp4": "C:\\Users\\mm761\\.gemini\\antigravity\\scratch\\yt-factory\\output\\how-toys-r-us-was-killed-from-the-inside-20261201-220120\\short_9x16.mp4",
+  "thumbnail_png": "C:\\Users\\mm761\\.gemini\\antigravity\\scratch\\yt-factory\\output\\how-toys-r-us-was-killed-from-the-inside-20261201-220120\\thumbnail_1280x720.png",
+  "muse_long": {
+    "uploaded": false,
+    "skipped": true,
+    "reason": "MUSE_API_KEY not set in .env"
+  },
+  "muse_short": {
+    "uploaded": false,
+    "skipped": true,
+    "reason": "MUSE_API_KEY not set in .env"
+  },
+  "yt_long": {
+    "uploaded": false,
+    "skipped": true,
+    "reason": "client_secrets.json not found \u2014 run OAuth setup to enable auto-publish"
+  },
+  "yt_short": {
+    "uploaded": false,
+    "skipped": true,
+    "reason": "client_secrets.json not found \u2014 run OAuth setup to enable auto-publish"
+  }
+}

@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:01,435
+Forty seven billion dollars.
+
+2
+00:00:01,475 --> 00:00:02,910
+That was the price
+
+3
+00:00:02,950 --> 00:00:04,385
+tag Wall Street put
+
+4
+00:00:04,425 --> 00:00:05,860
+on a company that
+
+5
+00:00:05,900 --> 00:00:07,335
+lost two million dollars
+
+6
+00:00:07,375 --> 00:00:08,810
+every single day.
+
+7
+00:00:08,850 --> 00:00:10,285
+On paper it looked
+
+8
+00:00:10,325 --> 00:00:11,760
+like a hyper-growth tech
+
+9
+00:00:11,800 --> 00:00:13,235
+unicorn. In reality, it
+
+10
+00:00:13,275 --> 00:00:14,710
+signed fifteen-year office leases
+
+11
+00:00:14,750 --> 00:00:16,185
+and rented them out
+
+12
+00:00:16,225 --> 00:00:17,660
+month to month.

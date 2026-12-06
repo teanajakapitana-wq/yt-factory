@@ -1,0 +1,55 @@
+{
+  "topic": "Why WeWork Burned $47 Billion in 6 Weeks",
+  "title": "How a $47 Billion Empire Collapsed in 6 Weeks",
+  "alt_titles": [
+    "The $47B Illusion: Inside the Fastest Corporate Meltdown",
+    "Why Wall Street's Favorite Startup Imploded Overnight"
+  ],
+  "description": "In 2019, one of the most hyped companies in Silicon Valley was valued at $47 billion. Six weeks after filing its S-1, the entire illusion shattered.\n\nIn this breakdown, we trace the exact financial mechanics, lease-liability mismatch, and governance loopholes behind the collapse.\n\nChapters:\n00:00 The $47 Billion Illusion\n00:08 The Business Model Trap\n00:16 The S-1 Filing Shock\n00:24 The Lesson Every Investor Learned\n\n#business #finance #casestudy #economics",
+  "tags": [
+    "business documentary",
+    "corporate collapse",
+    "finance explained",
+    "startup failure",
+    "wall street",
+    "economics",
+    "case study",
+    "investing"
+  ],
+  "thumbnail_headline": "$47B GONE",
+  "thumbnail_subtext": "IN 6 WEEKS",
+  "scenes": [
+    {
+      "id": 1,
+      "label": "THE HOOK",
+      "narration": "Forty seven billion dollars. That was the price tag Wall Street put on a company that lost two million dollars every single day.",
+      "callout": "$47B VALUATION -> -$2M / DAY",
+      "visual_query": "wall street skyscrapers dark aerial night",
+      "is_short_hook": true
+    },
+    {
+      "id": 2,
+      "label": "THE TRAP",
+      "narration": "On paper it looked like a hyper-growth tech unicorn. In reality, it signed fifteen-year office leases and rented them out month to month.",
+      "callout": "15-YEAR DEBT vs 30-DAY REVENUE",
+      "visual_query": "modern glass office building interior empty",
+      "is_short_hook": true
+    },
+    {
+      "id": 3,
+      "label": "THE COLLAPSE",
+      "narration": "The moment the IPO paperwork went public, investors saw forty seven billion in future lease obligations and pulled the plug in six weeks.",
+      "callout": "S-1 FILING EXPOSED EVERYTHING",
+      "visual_query": "stock market crash red chart screen",
+      "is_short_hook": false
+    },
+    {
+      "id": 4,
+      "label": "THE TAKEAWAY",
+      "narration": "Hype can inflate a valuation overnight, but cash flow always collects the bill. Subscribe for weekly breakdowns of the hidden mechanics behind modern business.",
+      "callout": "CASH FLOW ALWAYS WINS",
+      "visual_query": "financial analyst city skyline sunset",
+      "is_short_hook": false
+    }
+  ]
+}
